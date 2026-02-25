@@ -1,0 +1,5 @@
+function sapaUser() {
+  alert("Halo User!");
+}
+//Panggil:
+sapaUser();
